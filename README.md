@@ -1,1 +1,3 @@
 # GenerativeAI
+
+## Env Setup
